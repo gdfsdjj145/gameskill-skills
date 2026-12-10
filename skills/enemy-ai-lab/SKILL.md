@@ -1,6 +1,7 @@
 ---
 name: enemy-ai-lab
-description: Refactor monotonous AI-written enemies into tactical roguelike encounters using 4 rules: eliminate fake rest moves (0-damage openings), 100% accurate shared-formula intent telegraphs, live interruptible weaknesses (shield-break stagger / half-HP break), and visible cause-and-effect without spoiler tutorial text.
+description: "Refactor monotonous AI-written enemies into tactical roguelike encounters using 4 rules: eliminate fake rest moves (0-damage openings), 100% accurate shared-formula intent telegraphs, live interruptible weaknesses (shield-break stagger / half-HP break), and visible cause-and-effect without spoiler tutorial text."
+license: "MIT"
 ---
 
 # 4-Layer Tactical Enemy AI & Intent Contract

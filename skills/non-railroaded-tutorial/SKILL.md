@@ -1,6 +1,7 @@
 ---
 name: non-railroaded-tutorial
-description: Replace frustrating grey-screen forced-click tutorials with a 3-layer free-trial onboarding architecture (tutorial.gd): full input freedom over a real deck (lock only the 4-card opening hand, keep allowed() open and provision() empty so later turns draw from a real 8-card deck), causal effect verification (advances on demonstrated effects like enemy_hit.blocked > other_shield rather than raw button clicks), and a 1 HP sparring safety floor (training_sparring = true) paired with a live single-step deficit scanner (target(t)). Use in roguelike deckbuilders, strategy, or action games where players hate forced tutorial rails.
+description: "Replace frustrating grey-screen forced-click tutorials with a 3-layer free-trial onboarding architecture (tutorial.gd): full input freedom over a real deck (lock only the 4-card opening hand, keep allowed() open and provision() empty so later turns draw from a real 8-card deck), causal effect verification (advances on demonstrated effects like enemy_hit.blocked > other_shield rather than raw button clicks), and a 1 HP sparring safety floor (training_sparring = true) paired with a live single-step deficit scanner (target(t)). Use in roguelike deckbuilders, strategy, or action games where players hate forced tutorial rails."
+license: "MIT"
 ---
 
 # Non-Railroaded Free-Trial Tutorial Contract (`tutorial.gd`)

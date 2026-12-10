@@ -1,6 +1,7 @@
 ---
 name: holo-cards
-description: Upgrade any existing 2D game card artwork into a 3D tilting SAR holographic foil card purely via code (3-mask preprocessing + 8-layer metallic edge thickness + soft-light dark-zone rainbow diffraction + Sobel ink emboss + sweep-synced 4-point star flares). Never redraw original card art with generative AI.
+description: "Upgrade any existing 2D game card artwork into a 3D tilting SAR holographic foil card purely via code (3-mask preprocessing + 8-layer metallic edge thickness + soft-light dark-zone rainbow diffraction + Sobel ink emboss + sweep-synced 4-point star flares). Never redraw original card art with generative AI."
+license: "MIT"
 ---
 
 # Code-Driven SAR Holographic Foil Card Shader

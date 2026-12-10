@@ -1,6 +1,7 @@
 ---
 name: leash-aggro-reset
-description: Implement exploit-proof Enemy Leash Radius, Evade Invulnerability, and AAA Soft-Leash Grace (tether warning + active melee hit-extension) so players cannot kite bosses into Starter Villages or cliff-cheese them, without suffering unfair 1-pixel resets at 6% Boss HP.
+description: "Implement exploit-proof Enemy Leash Radius, Evade Invulnerability, and AAA Soft-Leash Grace (tether warning + active melee hit-extension) so players cannot kite bosses into Starter Villages or cliff-cheese them, without suffering unfair 1-pixel resets at 6% Boss HP."
+license: "MIT"
 ---
 
 # Enemy Leash Radius & Fair Soft-Leash Reset (EP34)

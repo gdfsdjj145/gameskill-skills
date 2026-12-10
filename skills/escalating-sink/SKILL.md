@@ -1,6 +1,7 @@
 ---
 name: escalating-sink
-description: Design an Escalating Shop Sink for card removal / deck thinning in roguelike deckbuilders (15 -> 20 -> 25 -> 30 escalating price ladder, once-per-shop cap, hard MIN_DECK=5 floor, and intentional price crossover above Rare Relics on purge #3). Use when building shops, economy sinks, or curing deck bloat without enabling 5-card infinite loops.
+description: "Design an Escalating Shop Sink for card removal / deck thinning in roguelike deckbuilders (15 -> 20 -> 25 -> 30 escalating price ladder, once-per-shop cap, hard MIN_DECK=5 floor, and intentional price crossover above Rare Relics on purge #3). Use when building shops, economy sinks, or curing deck bloat without enabling 5-card infinite loops."
+license: "MIT"
 ---
 
 # Escalating Shop Sink Contract (Deck Removal Economy)

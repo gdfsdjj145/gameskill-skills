@@ -1,6 +1,7 @@
 ---
 name: dodge-roll-iframes
-description: Implement crisp action-game Dodge Roll Invincibility Frames (I-Frames) with Frame-1 Hurtbox Disable, Vulnerable Post-Roll Recovery (roll-catch window), Per-Swing Hit-Once Latches, and optional Perfect-Dodge Witch-Time slow motion.
+description: "Implement crisp action-game Dodge Roll Invincibility Frames (I-Frames) with Frame-1 Hurtbox Disable, Vulnerable Post-Roll Recovery (roll-catch window), Per-Swing Hit-Once Latches, and optional Perfect-Dodge Witch-Time slow motion."
+license: "MIT"
 ---
 
 # Dodge Roll Invincibility Frames & Hurtbox State Machine (EP35)

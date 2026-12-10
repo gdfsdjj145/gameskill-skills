@@ -1,6 +1,7 @@
 ---
 name: opening-blessing-buckets
-description: Architect Minute-0 roguelike 3-choice opening blessings using strict 3-slot bucketing (Safe Floor / Build-Defining / Explicit High-Risk Gamble) plus a hidden Newly-Unlocked Card Slot-1 priority override. Eliminates the 1.8% all-downside instant-restart bug and 67.9% missing-archetype failure rate of flat 8-pool random sampling.
+description: "Architect Minute-0 roguelike 3-choice opening blessings using strict 3-slot bucketing (Safe Floor / Build-Defining / Explicit High-Risk Gamble) plus a hidden Newly-Unlocked Card Slot-1 priority override. Eliminates the 1.8% all-downside instant-restart bug and 67.9% missing-archetype failure rate of flat 8-pool random sampling."
+license: "MIT"
 ---
 
 # Opening 3-Slot Blessing Buckets & New-Unlock Slot-1 Priority

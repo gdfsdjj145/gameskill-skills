@@ -1,6 +1,7 @@
 ---
 name: stealth-grass-vision
-description: Implement reliable Tall-Grass Stealth & Guard Vision Cone Detection (Trigger Box + Foot/Toe Overlap + Coyote Stealth Grace + Proximity Bump Reveal + Gradual Suspicion Gauge) without fragile per-pixel mesh occlusion or jarring 1-pixel binary alert snaps.
+description: "Implement reliable Tall-Grass Stealth & Guard Vision Cone Detection (Trigger Box + Foot/Toe Overlap + Coyote Stealth Grace + Proximity Bump Reveal + Gradual Suspicion Gauge) without fragile per-pixel mesh occlusion or jarring 1-pixel binary alert snaps."
+license: "MIT"
 ---
 
 # Tall-Grass Trigger Box & Guard Vision Cone Stealth (EP31)

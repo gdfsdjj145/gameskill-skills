@@ -1,8 +1,7 @@
 ---
 name: game-ui-kit
-description: Add common game UI to web games: health/mana bars with delayed damage trail, skill cooldown buttons (conic-gradient mask + hotkey), typewriter dialog box, achievement/notification toasts, combo counter, game buttons, magic circles (expand/rotate/collapse) and firework celebrations (peony/ring/willow/heart), with default/pixel/fantasy themes. Use when the user says "make a magic circle / fireworks on level clear / make a health bar / skill cooldown / dialog box / achievement popup / the game UI is too plain".
-license: MIT (gameskill.dev original)
-version: 1.1.1
+description: "Add common game UI to web games: health/mana bars with delayed damage trail, skill cooldown buttons (conic-gradient mask + hotkey), typewriter dialog box, achievement/notification toasts, combo counter, game buttons, magic circles (expand/rotate/collapse) and firework celebrations (peony/ring/willow/heart), with default/pixel/fantasy themes. Use when the user says \"make a magic circle / fireworks on level clear / make a health bar / skill cooldown / dialog box / achievement popup / the game UI is too plain\"."
+license: "MIT"
 ---
 
 # game-ui-kit · Game UI Components

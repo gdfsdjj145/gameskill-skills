@@ -1,6 +1,7 @@
 ---
 name: clutch-hp-illusion
-description: Engineer dramatic low-HP clutch comeback ("丝血反杀") feel using 3 player-psychology dark-box mechanics: a nonlinear visual HP bar (25% true HP rendered as a 10% red sliver), one-shot protection (clamping a lethal hit at 1 HP once per fight while slowing the Boss's next windup by 1.65x), and a 120 BPM crimson heartbeat warning that flips into a high-impact comeback release. Use in action, roguelike, souls-like, or boss-fight games where players should feel heroic narrow escapes instead of sudden unfair one-shots.
+description: "Engineer dramatic low-HP clutch comeback (\"丝血反杀\") feel using 3 player-psychology dark-box mechanics: a nonlinear visual HP bar (25% true HP rendered as a 10% red sliver), one-shot protection (clamping a lethal hit at 1 HP once per fight while slowing the Boss's next windup by 1.65x), and a 120 BPM crimson heartbeat warning that flips into a high-impact comeback release. Use in action, roguelike, souls-like, or boss-fight games where players should feel heroic narrow escapes instead of sudden unfair one-shots."
+license: "MIT"
 ---
 
 # Clutch Comeback ("丝血反杀") Dark-Box Contract

@@ -1,6 +1,7 @@
 ---
 name: deterministic-crit
-description: Replace frustrating RNG crit dice (where 50% crit rate still suffers a 5-miss dry streak in 55.2% of 50-swing runs) with a 3-formula deterministic charge-stage crit architecture: flat stage damage scaling (damage = 5 + stages * 4, +5 upgraded), a dual-channel guaranteed crit gate (crit_ready = (cards >= 2) || (stages >= 3)), and an independent 1.5x final multiplier (17 * 1.5 = 25) accelerated by a 0-AP tempo card that charges 2 held cards at once. Use in roguelike deckbuilders, tactical RPGs, or action games where finishers should reward calculation instead of coin-flip luck.
+description: "Replace frustrating RNG crit dice (where 50% crit rate still suffers a 5-miss dry streak in 55.2% of 50-swing runs) with a 3-formula deterministic charge-stage crit architecture: flat stage damage scaling (damage = 5 + stages * 4, +5 upgraded), a dual-channel guaranteed crit gate (crit_ready = (cards >= 2) || (stages >= 3)), and an independent 1.5x final multiplier (17 * 1.5 = 25) accelerated by a 0-AP tempo card that charges 2 held cards at once. Use in roguelike deckbuilders, tactical RPGs, or action games where finishers should reward calculation instead of coin-flip luck."
+license: "MIT"
 ---
 
 # Deterministic Crit & Charge-Stage Finisher Contract

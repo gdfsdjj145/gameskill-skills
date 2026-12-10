@@ -1,6 +1,7 @@
 ---
 name: attack-token-queue
-description: Implement the AAA Attack Token System (Crowd Combat Director) used in Sifu, Batman Arkham, and Ghost of Tsushima so 10 surrounded enemies feel tense and menacing without dogpiling or stun-locking the player in 1 second. Covers central token budgets, global telegraph stagger, outer-ring orbit slots, anti-starvation priority scoring, and instant token release on parry/stagger.
+description: "Implement the AAA Attack Token System (Crowd Combat Director) used in Sifu, Batman Arkham, and Ghost of Tsushima so 10 surrounded enemies feel tense and menacing without dogpiling or stun-locking the player in 1 second. Covers central token budgets, global telegraph stagger, outer-ring orbit slots, anti-starvation priority scoring, and instant token release on parry/stagger."
+license: "MIT"
 ---
 
 # Attack Token System — Multi-Enemy Crowd Combat Director (EP30)

@@ -1,6 +1,7 @@
 ---
 name: video-to-sprite-animation
-description: Convert an AI-generated black-background action video (e.g., Seedance, Kling, Runway) into a clean, lag-free transparent sprite animation for 2D games. Covers split-zone alpha matting (preserving dark clothing/hair while keeping translucent fire/glow), foot-root anchor locking, non-linear combat timing compression with hit-stop, atlas/frame manifest packing, and first-cast texture prewarming.
+description: "Convert an AI-generated black-background action video (e.g., Seedance, Kling, Runway) into a clean, lag-free transparent sprite animation for 2D games. Covers split-zone alpha matting (preserving dark clothing/hair while keeping translucent fire/glow), foot-root anchor locking, non-linear combat timing compression with hit-stop, atlas/frame manifest packing, and first-cast texture prewarming."
+license: "MIT"
 ---
 
 # Video to Transparent Game Sprite Animation

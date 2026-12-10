@@ -1,8 +1,7 @@
 ---
 name: hit-juice
-description: Add hit feel to 2D web games (Canvas2D, DOM, Phaser, PixiJS, etc.): trauma-based screen shake, hit stop, white flash, hit flicker, squash and stretch, knockback, hit sparks, damage numbers, mobile vibration. Use when the user says "hit feel is weak / add some juice / hit feedback / screen shake / damage numbers / combat feels flat".
-license: MIT (original by gameskill.dev)
-version: 1.0.1
+description: "Add hit feel to 2D web games (Canvas2D, DOM, Phaser, PixiJS, etc.): trauma-based screen shake, hit stop, white flash, hit flicker, squash and stretch, knockback, hit sparks, damage numbers, mobile vibration. Use when the user says \"hit feel is weak / add some juice / hit feedback / screen shake / damage numbers / combat feels flat\"."
+license: "MIT"
 ---
 
 # hit-juice · Hit Feel

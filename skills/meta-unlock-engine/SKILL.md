@@ -1,6 +1,7 @@
 ---
 name: meta-unlock-engine
-description: Build a 3-layer Progressive Meta-Unlock Engine for roguelikes (40+30 Starter/Exploration Relic Split with Zero Base-Stat Inflation, Dual-Track XP Pity + Mastery Shortcut Unlocking, and ×3.5 Fresh Spotlight Weighting for the next 2 runs). Use when designing roguelike meta-progression that hooks players with new builds instead of stat grinds.
+description: "Build a 3-layer Progressive Meta-Unlock Engine for roguelikes (40+30 Starter/Exploration Relic Split with Zero Base-Stat Inflation, Dual-Track XP Pity + Mastery Shortcut Unlocking, and ×3.5 Fresh Spotlight Weighting for the next 2 runs). Use when designing roguelike meta-progression that hooks players with new builds instead of stat grinds."
+license: "MIT"
 ---
 
 # 3-Layer Progressive Meta-Unlock Engine

@@ -1,6 +1,7 @@
 ---
 name: controlled-rng
-description: Implement a 3-slot Controlled RNG reward dealer for roguelike deckbuilders and loot games (Synergy slot + Wild slot + Pity/Rarity slot) with display shuffle, elite floor guarantees, and 1000-roll distribution checks. Use when designing card rewards, shop offers, or roguelike draft pools that feel lucky without hard-locking builds.
+description: "Implement a 3-slot Controlled RNG reward dealer for roguelike deckbuilders and loot games (Synergy slot + Wild slot + Pity/Rarity slot) with display shuffle, elite floor guarantees, and 1000-roll distribution checks. Use when designing card rewards, shop offers, or roguelike draft pools that feel lucky without hard-locking builds."
+license: "MIT"
 ---
 
 # Controlled RNG 3-Slot Reward Dealer

@@ -1,6 +1,7 @@
 ---
 name: defense-graded-rage
-description: Design readable, rewarding enemy rage mechanics for turn-based RPGs and roguelike deckbuilders where boss/mob ultimate damage grades the player's defense instead of rolling opaque RNG or punishing slow turns: fixed 3-beat cycle (Beat 1 Atk 3 -> Beat 2 Atk 2 + Block 3 -> Beat 3 Ultimate = 3 + current_rage), true HP-damage rage trigger (base +1 per beat, if (hp_damage > 0) rage += 1 so full block/evade caps the ultimate at 5 while eating HP damage spikes it to 7), and immediate post-ultimate rage reset (0/4) + self Vulnerable (+50% damage taken next turn) to hand the player a juicy counterattack window.
+description: "Design readable, rewarding enemy rage mechanics for turn-based RPGs and roguelike deckbuilders where boss/mob ultimate damage grades the player's defense instead of rolling opaque RNG or punishing slow turns: fixed 3-beat cycle (Beat 1 Atk 3 -> Beat 2 Atk 2 + Block 3 -> Beat 3 Ultimate = 3 + current_rage), true HP-damage rage trigger (base +1 per beat, if (hp_damage > 0) rage += 1 so full block/evade caps the ultimate at 5 while eating HP damage spikes it to 7), and immediate post-ultimate rage reset (0/4) + self Vulnerable (+50% damage taken next turn) to hand the player a juicy counterattack window."
+license: "MIT"
 ---
 
 # Defense-Graded Enemy Rage & 3-Beat Counterattack Contract

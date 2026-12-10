@@ -1,6 +1,7 @@
 ---
 name: map-route-lab
-description: Build a 4-layer Roguelike Map Generator that eliminates fake choices (0% row-1 start merging, 7-lane cross-region planar walks with zero edge crossings, >=55% two-exit branching rate, and mandatory safe bypass paths before every Elite node).
+description: "Build a 4-layer Roguelike Map Generator that eliminates fake choices (0% row-1 start merging, 7-lane cross-region planar walks with zero edge crossings, >=55% two-exit branching rate, and mandatory safe bypass paths before every Elite node)."
+license: "MIT"
 ---
 
 # 4-Layer Roguelike Map Generator (Real Choices, Not Linear Corridors)

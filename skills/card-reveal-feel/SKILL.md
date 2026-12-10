@@ -1,6 +1,7 @@
 ---
 name: card-reveal-feel
-description: Implement rarity-tiered card reveal motion and audio for deckbuilders and gacha games — 0ms instant flip for Common cards and a crisp 0.30s anticipation shake + golden light leak + rising pitch sweep + 3D flip burst for Gold Rare/UR cards. Never use flat 0ms reveals for rares or 5-second unskippable cutscenes.
+description: "Implement rarity-tiered card reveal motion and audio for deckbuilders and gacha games — 0ms instant flip for Common cards and a crisp 0.30s anticipation shake + golden light leak + rising pitch sweep + 3D flip burst for Gold Rare/UR cards. Never use flat 0ms reveals for rares or 5-second unskippable cutscenes."
+license: "MIT"
 ---
 
 # Rarity-Tiered Card Reveal Ritual (0.30s Anticipation Rule)

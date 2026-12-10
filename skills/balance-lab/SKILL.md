@@ -1,6 +1,7 @@
 ---
 name: balance-lab
-description: Tune roguelike difficulty curves without breaking weak archetypes using 4 rules: 100+ seeded headless baseline simulations first, ban global +ATK reverse pressure, tune normal-fight PACING_HP multipliers (1.0 -> 1.1 -> 1.3), and isolate scope by locking elites, bosses, and economy.
+description: "Tune roguelike difficulty curves without breaking weak archetypes using 4 rules: 100+ seeded headless baseline simulations first, ban global +ATK reverse pressure, tune normal-fight PACING_HP multipliers (1.0 -> 1.1 -> 1.3), and isolate scope by locking elites, bosses, and economy."
+license: "MIT"
 ---
 
 # 4-Rule Roguelike Numerical Balance Protocol

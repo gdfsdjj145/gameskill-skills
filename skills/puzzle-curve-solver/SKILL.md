@@ -1,6 +1,7 @@
 ---
 name: puzzle-curve-solver
-description: Design and verify viral peel-and-match / pixel-flow / knit-unravel casual puzzle levels with exact color conservation, perimeter BFS exposure, a bounded heuristic DFS 5-slot solvability proof, and Monte Carlo blind-bot difficulty curve tuning (100% -> 82% -> 58% -> 36%). Use whenever building slot-based casual puzzles that must feel tense without unwinnable deadlocks.
+description: "Design and verify viral peel-and-match / pixel-flow / knit-unravel casual puzzle levels with exact color conservation, perimeter BFS exposure, a bounded heuristic DFS 5-slot solvability proof, and Monte Carlo blind-bot difficulty curve tuning (100% -> 82% -> 58% -> 36%). Use whenever building slot-based casual puzzles that must feel tense without unwinnable deadlocks."
+license: "MIT"
 ---
 
 # Solvable Puzzle Curve & Blind-Bot Difficulty Tuner

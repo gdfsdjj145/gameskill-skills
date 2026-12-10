@@ -1,6 +1,7 @@
 ---
 name: hit-feel
-description: Add crisp 5-layer combat hit feel to any 2D game (Distance Bridge, Hit-Stop, 2-Frame Pure White Flash + 4-Frame Tint, Front Impact Core + Squash/Knockback, and ±18px Staggered Damage Numbers + 3-Band Layered SFX). Use whenever AI-generated attacks feel floaty, weak, or like hitting air.
+description: "Add crisp 5-layer combat hit feel to any 2D game (Distance Bridge, Hit-Stop, 2-Frame Pure White Flash + 4-Frame Tint, Front Impact Core + Squash/Knockback, and ±18px Staggered Damage Numbers + 3-Band Layered SFX). Use whenever AI-generated attacks feel floaty, weak, or like hitting air."
+license: "MIT"
 ---
 
 # 5-Layer Combat Hit Feel Contract

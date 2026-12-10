@@ -1,6 +1,7 @@
 ---
 name: campfire-greed
-description: Design high-tension roguelike Campfire / Rest Site choices using the "HP is a Currency" principle: mutually exclusive 3-way opportunity costs (Heal vs Card Upgrade vs Core Art Training) mathematically calibrated so half-HP pre-boss decisions create real tension between survival and snowballing.
+description: "Design high-tension roguelike Campfire / Rest Site choices using the \"HP is a Currency\" principle: mutually exclusive 3-way opportunity costs (Heal vs Card Upgrade vs Core Art Training) mathematically calibrated so half-HP pre-boss decisions create real tension between survival and snowballing."
+license: "MIT"
 ---
 
 # High-Tension Campfire / Rest Site Design ("HP Is a Currency")

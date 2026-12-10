@@ -1,6 +1,7 @@
 ---
 name: relic-design
-description: Cure the AI "poison contract" anti-pattern in roguelike relic/item design — build purely positive, exciting power-ups and prevent infinite loops via deterministic trigger-priority queues and per-turn caps instead of tacked-on negative penalties.
+description: "Cure the AI \"poison contract\" anti-pattern in roguelike relic/item design — build purely positive, exciting power-ups and prevent infinite loops via deterministic trigger-priority queues and per-turn caps instead of tacked-on negative penalties."
+license: "MIT"
 ---
 
 # Positive Relic Design & Ordered Trigger Queues

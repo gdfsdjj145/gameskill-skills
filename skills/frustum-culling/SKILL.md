@@ -1,6 +1,7 @@
 ---
 name: frustum-culling
-description: Implement 60fps open-world camera View-Frustum Culling with Bounding-Sphere Guard Margins, Shadow-Caster Padding, and Hierarchical Chunk Bucketing so mobile and Web GPUs skip ~70% of off-screen geometry without edge pop-in glitches.
+description: "Implement 60fps open-world camera View-Frustum Culling with Bounding-Sphere Guard Margins, Shadow-Caster Padding, and Hierarchical Chunk Bucketing so mobile and Web GPUs skip ~70% of off-screen geometry without edge pop-in glitches."
+license: "MIT"
 ---
 
 # 3D Open-World View-Frustum Culling (EP33)

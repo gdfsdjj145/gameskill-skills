@@ -1,6 +1,7 @@
 ---
 name: boss-phase-transition
-description: Design multi-phase boss fights for roguelike deckbuilders, RPGs, and action games that keep second-half tension high without frustrating players: one-shot HP threshold gates (if hp <= threshold && !transformed) plus hard phase-boundary HP clamps on multi-phase final bosses (e.g. 148 HP -> 96 -> 45 clamp prevents a -70 burst from skipping Phase 2), shield-and-damage rewards with strictly zero boss HP healing (+6/+8/+10/+12 temporary shield instead of refilling HP), and moveset upgrades (more hits 4x2->4x3, heavier blows 14->17, faster tempo) that split one long battle into two climax acts.
+description: "Design multi-phase boss fights for roguelike deckbuilders, RPGs, and action games that keep second-half tension high without frustrating players: one-shot HP threshold gates (if hp <= threshold && !transformed) plus hard phase-boundary HP clamps on multi-phase final bosses (e.g. 148 HP -> 96 -> 45 clamp prevents a -70 burst from skipping Phase 2), shield-and-damage rewards with strictly zero boss HP healing (+6/+8/+10/+12 temporary shield instead of refilling HP), and moveset upgrades (more hits 4x2->4x3, heavier blows 14->17, faster tempo) that split one long battle into two climax acts."
+license: "MIT"
 ---
 
 # Boss Half-HP Phase Transition & Hard Phase-Lock Contract

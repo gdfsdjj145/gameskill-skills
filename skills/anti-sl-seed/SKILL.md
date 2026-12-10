@@ -1,6 +1,7 @@
 ---
 name: anti-sl-seed
-description: Implement Deterministic Seed Anti-Save-Scumming for roguelikes and single-player strategy games — lock gambling, card rewards, and shop rerolls to hash(runSeed, nodeId) at room entry while intentionally preserving a combat retry seam ("prevent farming, forgive misclicks"). Use when designing save persistence, seeded RNG streams, or event outcomes.
+description: "Implement Deterministic Seed Anti-Save-Scumming for roguelikes and single-player strategy games — lock gambling, card rewards, and shop rerolls to hash(runSeed, nodeId) at room entry while intentionally preserving a combat retry seam (\"prevent farming, forgive misclicks\"). Use when designing save persistence, seeded RNG streams, or event outcomes."
+license: "MIT"
 ---
 
 # Deterministic Seed & The Anti-SL Seam

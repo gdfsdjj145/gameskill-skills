@@ -1,6 +1,7 @@
 ---
 name: coyote-time-jump-buffer
-description: Implement responsive 2D/3D platformer jumping with Coyote Time (85–145ms post-ledge grace), Jump Input Buffer (100–150ms pre-landing queue), Variable Jump Cut, and Ledge Edge Nudge so players never lose cliff jumps to frame-exact input jitter.
+description: "Implement responsive 2D/3D platformer jumping with Coyote Time (85–145ms post-ledge grace), Jump Input Buffer (100–150ms pre-landing queue), Variable Jump Cut, and Ledge Edge Nudge so players never lose cliff jumps to frame-exact input jitter."
+license: "MIT"
 ---
 
 # Coyote Time & Jump Input Buffer (EP32)

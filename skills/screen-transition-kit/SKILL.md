@@ -1,8 +1,7 @@
 ---
 name: screen-transition-kit
-description: Add scene transitions to web games: fade, iris, diamonds, pixel blocks, blinds, slash, curtain. Use when the user says "scene cuts feel too abrupt / add transitions / transition into battle / level switch animation / loading transition".
-license: MIT (gameskill.dev original)
-version: 1.0.1
+description: "Add scene transitions to web games: fade, iris, diamonds, pixel blocks, blinds, slash, curtain. Use when the user says \"scene cuts feel too abrupt / add transitions / transition into battle / level switch animation / loading transition\"."
+license: "MIT"
 ---
 
 # screen-transition-kit · Scene Transitions

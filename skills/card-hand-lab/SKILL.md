@@ -1,6 +1,7 @@
 ---
 name: card-hand-lab
-description: Build jitter-free, buttonless 2D card hand interactions (4-layer contract + 3-step UI subtraction): zero neighbor displacement on hover, zero blocking hover tooltips, disjoint hover strips, and drag-past-threshold casting with safe cancel zones. Use whenever AI-built card hands jitter, push neighbors, or clutter the screen with confirm buttons.
+description: "Build jitter-free, buttonless 2D card hand interactions (4-layer contract + 3-step UI subtraction): zero neighbor displacement on hover, zero blocking hover tooltips, disjoint hover strips, and drag-past-threshold casting with safe cancel zones. Use whenever AI-built card hands jitter, push neighbors, or clutter the screen with confirm buttons."
+license: "MIT"
 ---
 
 # 4-Layer Buttonless Card Hand & UI Subtraction Contract
